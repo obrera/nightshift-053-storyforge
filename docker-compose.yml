@@ -1,0 +1,9 @@
+services:
+  storyforge:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    volumes:
+      - storyforge-data:/app/data
+volumes:
+  storyforge-data:

@@ -1,0 +1,29 @@
+{
+  "name": "storyforge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "StoryForge collaborative writer room app with Hono, React, and SQLite",
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "build": "node scripts/build.mjs",
+    "start": "node dist/server/server/index.js",
+    "check-types": "node node_modules/typescript/bin/tsc --noEmit -p tsconfig.server.json && node node_modules/typescript/bin/tsc --noEmit -p tsconfig.client.json"
+  },
+  "dependencies": {
+    "@hono/node-server": "^1.14.1",
+    "better-sqlite3": "file:vendor/better-sqlite3",
+    "hono": "^4.6.10",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "zod": "^3.23.8"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.2",
+    "@types/react": "^18.3.12",
+    "@types/react-dom": "^18.3.1",
+    "@vitejs/plugin-react": "^4.3.3",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11"
+  }
+}
